@@ -2,46 +2,20 @@
 
 <img src="assets/banner.svg" alt="Akash - Software Developer, Website Designer, Graphic Designer" width="100%"/>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF7A00&center=true&vCenter=true&width=620&lines=Hi,+I'm+Akash;Training+to+become+the+Hokage+of+code;Believe+it!+Dattebayo!)
-
-[![Instagram](https://img.shields.io/badge/Instagram-@akash._8887-ff7a00?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/akash._8887)
-![Profile Views](https://komarev.com/ghpvc/?username=akash7897-png&color=ff7a00&style=for-the-badge)
+<a href="https://instagram.com/akash._8887"><img src="https://img.shields.io/badge/Instagram-@akash._8887-ff7a00?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<img src="https://komarev.com/ghpvc/?username=akash7897-png&color=ff7a00&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
 <br/>
 
-<div align="center">
-
-**Software Developer • Website Designer • Graphic Designer**
-
-I'm on my ninja path, learning, building and shipping.<br/>
-Every commit is a jutsu, every bug is a mission, and every design is a seal that brings an idea to life.
-
-🔥 Building clean, fast websites and pixel-perfect designs &nbsp;|&nbsp; 🌱 Leveling up full-stack and motion design<br/>
-🎨 Open for freelance web design, graphic design and dev missions
-
-</div>
+<div align="center"><img src="assets/glass-about.svg" alt="I build and design thoughtful digital experiences, with a focus on software development, web design, and visual design. Open to freelance missions." width="100%"/></div>
 
 <br/>
 
 <div align="center"><img src="assets/h-tools.svg" alt="Tools I fight with" width="100%"/></div>
 
-<div align="center">
-
-![HTML](https://img.shields.io/badge/HTML5-ff7a00?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-</div>
+<div align="center"><img src="assets/glass-stack.svg" alt="Glass-style skill cards for frontend, backend, design, and build tools: HTML5, CSS3, JavaScript, React, Node.js, Python, Figma, Photoshop, Illustrator, Git, and GitHub." width="100%"/></div>
 
 <br/>
 
@@ -49,10 +23,10 @@ Every commit is a jutsu, every bug is a mission, and every design is a seal that
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=akash7897-png&show_icons=true&theme=radical&border_color=ff7a00&border_radius=18&bg_color=14100c&title_color=ff7a00&icon_color=ff7a00&text_color=ffffff"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash7897-png&layout=compact&theme=radical&border_color=ff7a00&border_radius=18&bg_color=14100c&title_color=ff7a00&text_color=ffffff"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akash7897-png&show_icons=true&hide_border=false&border_color=ff7a00&border_radius=18&bg_color=0d1117&title_color=ffb347&icon_color=ff7a00&text_color=e6edf3" alt="GitHub profile statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash7897-png&layout=compact&hide_border=false&border_color=ff7a00&border_radius=18&bg_color=0d1117&title_color=ffb347&text_color=e6edf3" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=akash7897-png&theme=radical&border_radius=18&background=14100c&ring=ff7a00&fire=ff7a00&currStreakLabel=ff7a00&stroke=ff7a00"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=akash7897-png&hide_border=false&border_radius=18&background=0d1117&ring=ff7a00&fire=ffb347&currStreakLabel=ffb347&stroke=ff7a00&sideLabels=e6edf3&dates=9ba7b4" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -60,11 +34,7 @@ Every commit is a jutsu, every bug is a mission, and every design is a seal that
 
 <div align="center"><img src="assets/h-missions.svg" alt="S-Rank Missions" width="100%"/></div>
 
-| Mission | Jutsu | Rank |
-|---|---|---|
-| **Portfolio Website** — my personal dojo, showcasing code and design work | HTML, CSS, JavaScript | S |
-| **Web Design Missions** — responsive, modern websites for clients | Figma, React | A |
-| **Graphic Design Scrolls** — logos, posters and social media creatives | Photoshop, Illustrator | A |
+<div align="center"><img src="assets/glass-missions.svg" alt="Featured missions: portfolio website, responsive web design, and graphic design for logos, posters, and social media." width="100%"/></div>
 
 <br/>
 

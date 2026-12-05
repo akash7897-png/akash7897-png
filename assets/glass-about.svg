@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176">
+<defs>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b222d" stop-opacity=".96"/><stop offset="1" stop-color="#0d1117" stop-opacity=".94"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff7a00"/><stop offset="1" stop-color="#ffc16b"/></linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect x="8" y="8" width="884" height="160" rx="26" fill="url(#panel)" stroke="#fff" stroke-opacity=".18"/>
+<circle cx="92" cy="33" r="52" fill="#ff7a00" opacity=".14" filter="url(#glow)"/>
+<path d="M32 9h230" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+<text x="34" y="43" fill="#ffb347" font-family="Segoe UI,Verdana,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">ABOUT MY CREATIVE CODE PATH</text>
+<text x="34" y="78" fill="#f3f6fa" font-family="Segoe UI,Verdana,Arial,sans-serif" font-size="24" font-weight="700">I build, design, and ship thoughtful digital experiences.</text>
+<text x="34" y="103" fill="#aeb9c8" font-family="Segoe UI,Verdana,Arial,sans-serif" font-size="15">Clean code, purposeful visuals, and a curiosity-driven journey from idea to launch.</text>
+<g font-family="Segoe UI,Verdana,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".6">
+  <rect x="34" y="121" width="192" height="30" rx="15" fill="#fff" fill-opacity=".06" stroke="#ff9d3d" stroke-opacity=".52"/>
+  <circle cx="51" cy="136" r="4" fill="#ff9d3d"/>
+  <text x="64" y="140" fill="#eaf0f6">SOFTWARE DEVELOPMENT</text>
+  <rect x="237" y="121" width="157" height="30" rx="15" fill="#fff" fill-opacity=".06" stroke="#ff9d3d" stroke-opacity=".42"/>
+  <circle cx="254" cy="136" r="4" fill="#ff9d3d"/>
+  <text x="267" y="140" fill="#eaf0f6">WEB DESIGN</text>
+  <rect x="405" y="121" width="172" height="30" rx="15" fill="#fff" fill-opacity=".06" stroke="#ff9d3d" stroke-opacity=".42"/>
+  <circle cx="422" cy="136" r="4" fill="#ff9d3d"/>
+  <text x="435" y="140" fill="#eaf0f6">VISUAL DESIGN</text>
+  <rect x="588" y="121" width="278" height="30" rx="15" fill="#ff7a00" fill-opacity=".13" stroke="#ff9d3d" stroke-opacity=".58"/>
+  <text x="727" y="140" text-anchor="middle" fill="#ffc16b">OPEN TO FREELANCE MISSIONS</text>
+</g>
+</svg>
