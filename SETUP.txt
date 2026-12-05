@@ -1,0 +1,15 @@
+AKASH - GITHUB PROFILE SETUP (Naruto + glass theme)
+
+1. github.com par naya repository banao. Naam EXACT yahi rakho: akash7897-png
+   (Public rakhna, "Add a README" tick mat karna)
+2. Is zip ko extract karo. README.md, assets folder aur .github folder - teeno upload karo
+   (Add file > Upload files, folder drag-drop kar sakte ho)
+   NOTE: .github folder chhupa hua ho sakta hai - hidden files dikhana on karo.
+3. Photo banner ke andar hi laga di gayi hai. assets/akash.png alag se bhi rakhi hai.
+4. README.md me projects wali table me apne asli project ke naam aur links badal do.
+5. Repo > Settings > Actions > General > Workflow permissions > "Read and write" chuno.
+   Phir Actions tab me "Generate Snake" workflow ek baar Run karo.
+6. Kuch minute baad profile par snake animation dikhne lagega.
+
+Note: banner aur section headers animated SVG hain (GitHub par chalte hain).
+Stats cards aur badges online services se aate hain, internet chahiye.
